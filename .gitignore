@@ -1,0 +1,25 @@
+# The dataset is ~118 MB zipped and several hundred MB extracted.
+# See the README for the one-line download command.
+data/
+
+# Demo thumbnails are copied out of the dataset by train.py — regenerated,
+# not redistributed.
+static/samples/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Trained weights are committed (5 MB) so the app runs without retraining,
+# but keep stray checkpoints out.
+models/*.ckpt
+models/*.pth
+!models/product_classifier.pt
+
+.DS_Store
+.env
+.env.*

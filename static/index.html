@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Market Vision — Supermarket Product Classifier</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>Market&nbsp;Vision</h1>
+      <p class="tagline">
+        A convolutional neural network that identifies supermarket products from a photo —
+        the exact product, its product type, and the aisle it belongs to.
+      </p>
+      <dl class="scoreboard" id="scoreboard"></dl>
+    </header>
+
+    <main>
+      <section class="panel">
+        <h2>Try it</h2>
+
+        <div
+          class="dropzone"
+          id="dropzone"
+          role="button"
+          tabindex="0"
+          aria-label="Upload a product photo"
+        >
+          <input type="file" id="fileInput" accept="image/*" hidden />
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="dropicon">
+            <path
+              d="M12 16V4m0 0L8 8m4-4l4 4M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <p><strong>Drop a photo here</strong> or click to choose one</p>
+          <p class="hint">JPEG or PNG, up to 8&nbsp;MB</p>
+        </div>
+
+        <div class="result" id="result" hidden>
+          <div class="preview">
+            <img id="previewImg" alt="Uploaded product" />
+          </div>
+
+          <div class="readout">
+            <p class="verdict" id="verdict"></p>
+            <p class="verdict-sub" id="verdictSub"></p>
+            <ol class="bars" id="bars"></ol>
+          </div>
+        </div>
+
+        <p class="error" id="error" hidden></p>
+      </section>
+
+      <section class="panel">
+        <h2>Or pick a sample</h2>
+        <p class="hint">
+          Real photos from the held-out test split — the model never saw these during training.
+        </p>
+        <div class="gallery" id="gallery"></div>
+      </section>
+
+      <section class="panel">
+        <h2>How it performs</h2>
+        <div class="tablewrap">
+          <table id="classTable">
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Type</th>
+                <th>Aisle</th>
+                <th class="num">Test images</th>
+                <th class="num">Accuracy</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <h3>Most common mix-ups</h3>
+        <ul class="confusions" id="confusions"></ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        MobileNetV3-Small fine-tuned on the Grocery Store Dataset (Klasson et al.). Inference runs
+        locally on CPU — no external AI APIs.
+      </p>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
