@@ -1,0 +1,146 @@
+[
+  {
+    "file": "0_Golden-Delicious_001.jpg",
+    "truth": "Golden Delicious",
+    "coarse": "Apple",
+    "category": "Fruit"
+  },
+  {
+    "file": "2_Pink-Lady_037.jpg",
+    "truth": "Pink Lady",
+    "coarse": "Apple",
+    "category": "Fruit"
+  },
+  {
+    "file": "5_Avocado_003.jpg",
+    "truth": "Avocado",
+    "coarse": "Avocado",
+    "category": "Fruit"
+  },
+  {
+    "file": "8_Lemon_013.jpg",
+    "truth": "Lemon",
+    "coarse": "Lemon",
+    "category": "Fruit"
+  },
+  {
+    "file": "12_Galia-Melon_011.jpg",
+    "truth": "Galia Melon",
+    "coarse": "Melon",
+    "category": "Fruit"
+  },
+  {
+    "file": "16_Orange_001.jpg",
+    "truth": "Orange",
+    "coarse": "Orange",
+    "category": "Fruit"
+  },
+  {
+    "file": "19_Peach_036.jpg",
+    "truth": "Peach",
+    "coarse": "Peach",
+    "category": "Fruit"
+  },
+  {
+    "file": "24_Plum_006.jpg",
+    "truth": "Plum",
+    "coarse": "Plum",
+    "category": "Fruit"
+  },
+  {
+    "file": "28_Bravo-Apple-Juice_001.jpg",
+    "truth": "Bravo Apple Juice",
+    "coarse": "Juice",
+    "category": "Packages"
+  },
+  {
+    "file": "32_God-Morgon-Orange-Red-Grapefruit-Juice_003.jpg",
+    "truth": "God Morgon Orange Red Grapefruit Juice",
+    "coarse": "Juice",
+    "category": "Packages"
+  },
+  {
+    "file": "36_Tropicana-Juice-Smooth_020.jpg",
+    "truth": "Tropicana Juice Smooth",
+    "coarse": "Juice",
+    "category": "Packages"
+  },
+  {
+    "file": "40_Arla-Medium-Fat-Milk_019.jpg",
+    "truth": "Arla Medium Fat Milk",
+    "coarse": "Milk",
+    "category": "Packages"
+  },
+  {
+    "file": "44_Oatly-Natural-Oatghurt_006.jpg",
+    "truth": "Oatly Natural Oatghurt",
+    "coarse": "Oatghurt",
+    "category": "Packages"
+  },
+  {
+    "file": "48_Arla-Sour-Milk_001.jpg",
+    "truth": "Arla Sour Milk",
+    "coarse": "Sour Milk",
+    "category": "Packages"
+  },
+  {
+    "file": "52_Alpro-Shelf-Soy-Milk_004.jpg",
+    "truth": "Alpro Shelf Soy Milk",
+    "coarse": "Soy Milk",
+    "category": "Packages"
+  },
+  {
+    "file": "55_Arla-Natural-Yoghurt_021.jpg",
+    "truth": "Arla Natural Yoghurt",
+    "coarse": "Yoghurt",
+    "category": "Packages"
+  },
+  {
+    "file": "59_Asparagus_001.jpg",
+    "truth": "Asparagus",
+    "coarse": "Asparagus",
+    "category": "Vegetables"
+  },
+  {
+    "file": "62_Carrots_019.jpg",
+    "truth": "Carrots",
+    "coarse": "Carrots",
+    "category": "Vegetables"
+  },
+  {
+    "file": "64_Garlic_023.jpg",
+    "truth": "Garlic",
+    "coarse": "Garlic",
+    "category": "Vegetables"
+  },
+  {
+    "file": "67_Brown-Cap-Mushroom_035.jpg",
+    "truth": "Brown Cap Mushroom",
+    "coarse": "Mushroom",
+    "category": "Vegetables"
+  },
+  {
+    "file": "70_Orange-Bell-Pepper_007.jpg",
+    "truth": "Orange Bell Pepper",
+    "coarse": "Pepper",
+    "category": "Vegetables"
+  },
+  {
+    "file": "72_Yellow-Bell-Pepper_021.jpg",
+    "truth": "Yellow Bell Pepper",
+    "coarse": "Pepper",
+    "category": "Vegetables"
+  },
+  {
+    "file": "75_Sweet-Potato_025.jpg",
+    "truth": "Sweet Potato",
+    "coarse": "Potato",
+    "category": "Vegetables"
+  },
+  {
+    "file": "78_Regular-Tomato_044.jpg",
+    "truth": "Regular Tomato",
+    "coarse": "Tomato",
+    "category": "Vegetables"
+  }
+]

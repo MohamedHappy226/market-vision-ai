@@ -59,6 +59,23 @@ CNN from scratch, and this machine has no GPU. So:
 wildly in lighting and framing between stores, so colour jitter matters more here than it would
 on a clean product catalogue.
 
+## Live demo — no server involved
+
+**<https://market-vision-ten.vercel.app>**
+
+`export_onnx.py` converts the trained weights to ONNX (4.9 MB) and `web/` serves them as a
+static site. onnxruntime-web runs the network on the visitor's own machine, so the demo has no
+backend, no cold starts, and no upload — the photo never leaves the browser. A classification
+takes about 55 ms on a laptop CPU.
+
+The export refuses to ship if the ONNX graph and PyTorch disagree by more than 1e-3 on the
+logits, so the browser can't quietly serve different predictions than the API.
+
+```bash
+python export_onnx.py
+cd web && npm install && npx serve .
+```
+
 ## API
 
 | Endpoint | Description |
